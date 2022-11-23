@@ -1,0 +1,1 @@
+Wij hebben vooral samengewerkt via github desktop door al onze commits te doen van onze pages/updates. Hier hebben wij allemaal een deadline voor ingesteld zodat we voor vrijdag alles af kunnen hebben wat allemaal zonder problemen goed is gekomen.
